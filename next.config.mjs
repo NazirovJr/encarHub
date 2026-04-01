@@ -1,4 +1,19 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "ci.encar.com",
+        pathname: "/**",
+      },
+      {
+        protocol: "http",
+        hostname: "ci.encar.com",
+        pathname: "/**",
+      },
+    ],
+  },
+};
 
 export default nextConfig;
